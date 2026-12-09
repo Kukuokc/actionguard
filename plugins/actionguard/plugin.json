@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "actionguard",
+  "version": "0.1.0",
+  "description": "Source-bound validation for research-agent actions: interventions, replication counts, provenance and budgets.",
+  "author": {"name": "Kukuokc", "url": "https://github.com/Kukuokc"},
+  "repository": "https://github.com/Kukuokc/actionguard",
+  "keywords": ["codex", "research-agents", "action-validation"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ActionGuard",
+        "shortDescription": "Check research actions before execution",
+        "longDescription": "A local Codex skill and deterministic Python validator for single-intervention experimental actions. Recover supported choices, retain field evidence, check costs, and validate compiled actions.",
+        "developerName": "Kukuokc",
+        "category": "Developer Tools",
+        "brandColor": "#3159CD",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png",
+        "defaultPrompt": ["Use ActionGuard to check this experimental draft against my intervention library and remaining budget."]
+      }
+    }
+  }
+}

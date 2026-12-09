@@ -1,0 +1,14 @@
+{
+  "draft": "选择 A01，每组重复 4 次。",
+  "state": {
+    "candidate_mechanisms": [{"id": "H1", "associated_intervention_id": "A01"}],
+    "candidate_interventions": [
+      {"id": "A01", "name": "优化器替换", "aliases": ["更换优化器"], "one_time_cost": 2},
+      {"id": "A02", "name": "学习率调整", "aliases": ["调整学习率"], "one_time_cost": 3}
+    ],
+    "setup_cost": 2,
+    "repeat_cost_per_condition": 1,
+    "budget": 40
+  },
+  "remaining": 40
+}

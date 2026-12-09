@@ -1,0 +1,10 @@
+ActionGuard / The Action Gate
+
+Design: A cobalt folded doorway containing one pale-blue action tile. The doorway represents the validation boundary and the tile represents the proposed action.
+Website palette: midnight navy #101E3B, medium-dark cobalt #3159CD, ice blue #B9CDFF.
+Selected logo: actionguard-logo.png, original transparent PNG, generated with the built-in image generation tool. The original output is retained unchanged.
+
+Final generation prompt:
+Create ONE new memorable brand icon for ActionGuard, a thoughtful AI developer tool. Completely abandon letter monograms. New concept: the action gate — one solid medium-dark cobalt blue architectural folded gate, like a small sculptural doorway made by bending a single wide strip, with one tiny rounded white-blue square action tile sitting precisely in its open passage. The negative space is the defining feature: a calm off-center doorway. A single distinctive asymmetric silhouette, quietly playful and compact, like a beautiful abstract desk object reduced to an iconic flat graphic. Maximum three large shapes. Very broad forms, generous negative space, softly squared corners, a subtly slanted fold provides character. Strong identity and legibility at 24 px; premium software brand, approachable, not aggressive. Palette only rich blue #3159CD and pale ice blue #B9CDFF. Flat vector-like artwork; no texture, strokes, shading, lighting or mockup. Actual transparent background. Centered symbol occupies 82% of a square canvas. No letters or words, AG initials, shields, check marks, locks, sports emblems, arrows, infinity signs, generic hexagons, sparkles, robots, enclosing tile, captions or watermark.
+
+This is a raster brand asset, not an editable vector master. A vector redraw can follow after the visual direction is approved.

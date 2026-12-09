@@ -5,13 +5,13 @@
   <meta name="theme-color" content="#101e3b">
   <title>ActionGuard · 给 Agent 的下一步，加一道校验</title>
   <meta name="description" content="ActionGuard 为科研智能体提供动作校验。核对实验草稿中的干预、重复次数和预算，保留字段依据，接入你的 Python 工作流。">
-  <link rel="icon" type="image/png" href="assets/actionguard-gate.png"><link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/actionguard-bear.png"><link rel="stylesheet" href="styles.css?v=bear-20261209">
   <script type="module" src="app.mjs"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到主要内容</a>
 <header class="site-header"><div class="nav-wrap">
-  <a class="brand" href="#" aria-label="ActionGuard 首页"><img src="assets/actionguard-gate.png" alt="" width="32" height="32">ActionGuard<span class="version">v2</span></a>
+  <a class="brand" href="#" aria-label="ActionGuard 首页"><span class="logo-frame" aria-hidden="true"><img src="assets/actionguard-bear.png" alt="" width="32" height="32"></span>ActionGuard<span class="version">v2</span></a>
   <nav aria-label="主导航"><a href="#features">产品功能</a><a href="#playground">在线体验</a><a href="#integration">接入指南</a></nav>
   <a class="button nav-cta" href="downloads/actionguard-codex.zip" download>Codex 版 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10v5h10v-5M10 3v8m-3-3 3 3 3-3"/></svg></a>
 </div></header>
@@ -26,18 +26,18 @@
   <div class="hero-visual" aria-label="从实验草稿到动作校验的示意">
     <div class="visual-top"><span class="mono">YOUR AGENT / NEXT ACTION</span><span class="window-dots">•••</span></div>
     <div class="draft-note"><div class="mini-label">实验草稿</div><p>选择 <mark>A01</mark> 作为干预，<br>每组重复 <mark>4 次</mark>。</p><div class="note-bottom">自由文本输入 <span>draft.txt</span></div></div>
-    <div class="connector"><span></span><div><img src="assets/actionguard-gate.png" alt="" width="26" height="26">ActionGuard <b>校验层</b></div><span></span></div>
+    <div class="connector"><span></span><div><span class="logo-frame logo-frame--small" aria-hidden="true"><img src="assets/actionguard-bear.png" alt="" width="26" height="26"></span>ActionGuard <b>校验层</b></div><span></span></div>
     <div class="verified-card"><div class="verified-head"><span><i>✓</i> 通过校验</span><span class="mono">PASS</span></div><div class="code-mini"><div><span>arms</span><b>["A01"]</b><em>来源明确</em></div><div><span>n</span><b>4</b><em>范围合法</em></div><div><span>cost</span><b>12 / 40</b><em>预算充足</em></div></div><div class="verified-bottom"><span>准备交给下游执行器</span><span class="lock-icon">◇</span></div></div>
     <div class="visual-caption">保留草稿。核对选择。再交付执行。</div>
   </div>
-</div><div class="hero-strip wrap"><span>嵌入已有工作流</span><div>Agent 草稿</div><i class="line"></i><div class="strip-active"><img src="assets/actionguard-gate.png" alt="" width="20" height="20">ActionGuard</div><i class="line"></i><div>编译 / 执行接口</div><span class="strip-end">把关每个可恢复的选择</span></div></section>
+</div><div class="hero-strip wrap"><span>嵌入已有工作流</span><div>Agent 草稿</div><i class="line"></i><div class="strip-active"><span class="logo-frame logo-frame--small" aria-hidden="true"><img src="assets/actionguard-bear.png" alt="" width="20" height="20"></span>ActionGuard</div><i class="line"></i><div>编译 / 执行接口</div><span class="strip-end">把关每个可恢复的选择</span></div></section>
 
 <section class="features-section wrap" id="features"><div class="section-heading"><div><p class="eyebrow dark">BUILT FOR THE NEXT ACTION</p><h2>草稿很自由。<br>交给执行器的动作要明确。</h2></div><p>在 Agent 与工具之间，增加一个轻量的动作校验环节。让缺失信息、冲突选择和超预算提议有明确的处理出口。</p></div>
   <div class="features-grid"><article><div class="feature-icon">{ }</div><h3>核对关键字段</h3><p>检查干预身份与重复次数，验证取值范围和单干预约束。对缺失的选择返回明确反馈。</p><span class="feature-tag">干预 · 次数 · 合法性</span></article><article><div class="feature-icon">⌕</div><h3>每个字段，都有依据</h3><p>保留草稿原文或公开状态路径，支持已知干预 ID、精确别名和明确的最终修订。</p><span class="feature-tag">原文引用 · 状态路径</span></article><article><div class="feature-icon">≋</div><h3>执行之前，检查预算</h3><p>计入固定成本、干预成本与重复实验成本，同时核对单次上限和当前剩余预算。</p><span class="feature-tag">成本核算 · 预算约束</span></article></div>
 </section>
 
 <section class="playground-section" id="playground"><div class="wrap"><div class="section-heading playground-heading"><div><p class="eyebrow dark">TRY ACTIONGUARD</p><h2>放入一段草稿，<br>看看下一步能否继续。</h2></div><div><p>试试完整动作、缺少次数，或两个相互冲突的选择。也可以换成你自己的干预配置。</p><span class="privacy-tag"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 9h10v8H5zM7 9V6a3 3 0 0 1 6 0v3"/></svg>校验在浏览器本地完成，输入不上传</span></div></div>
-<div class="playground-shell"><div class="playground-bar"><span><img src="assets/actionguard-gate.png" alt="" width="22" height="22">ActionGuard Playground</span><button id="config-open" class="text-button">编辑干预配置 <span aria-hidden="true">⚙</span></button></div>
+<div class="playground-shell"><div class="playground-bar"><span><span class="logo-frame logo-frame--small" aria-hidden="true"><img src="assets/actionguard-bear.png" alt="" width="22" height="22"></span>ActionGuard Playground</span><button id="config-open" class="text-button">编辑干预配置 <span aria-hidden="true">⚙</span></button></div>
 <div class="playground-grid"><div class="input-pane"><div class="pane-title"><h3>实验草稿</h3><label class="example-label">选择示例<select id="example" aria-label="选择实验草稿示例"><option value="complete">完整动作</option><option value="missing">缺少重复次数</option><option value="conflict">干预选择冲突</option><option value="compile">别名与中文次数</option><option value="budget">预算不足</option><option value="revision">最终修订</option></select></label></div>
 <label for="draft" class="sr-only">输入实验草稿</label><textarea id="draft" spellcheck="false" maxlength="20000">选择 A01 作为干预，每组重复 4 次。</textarea><div class="input-hint"><span id="char-count">25 字</span><span>⌘ / Ctrl + Enter 校验</span></div>
 <div class="budget-row"><label for="remaining">剩余预算</label><div class="number-field"><input id="remaining" type="number" min="0" max="999999999" step="any" value="40"><span>单位</span></div><span id="budget-cap">单次上限 40</span></div>
@@ -67,10 +67,10 @@ python3 install_codex.py
 <span class="code-purple">cost</span>          成本与可用预算
 
 <span class="code-comment"># 缺少配置时，先补充真实干预库和成本</span></code></pre><div class="code-caption">Codex 整理草稿 · ActionGuard 校验 · 原执行器执行</div></div></div></section>
-<section class="brand-section"><div class="wrap"><div class="brand-story"><img src="assets/actionguard-gate.png" alt="ActionGuard 标志：蓝色关口与动作块" width="180" height="180"><div><p class="eyebrow">THE ACTION GATE</p><h3>一道关口，一个明确的动作。</h3><p>蓝色的折门代表校验边界，浅蓝色方块代表待交付的动作。只有字段和约束都得到确认，动作才进入下一步。</p></div></div></div></section>
+<section class="brand-section"><div class="wrap"><div class="brand-story"><div class="brand-art"><img src="assets/actionguard-bear.png" alt="ActionGuard 手写 ag 小熊标志" width="180" height="180"></div><div><p class="eyebrow">A LITTLE GUARD FOR YOUR NEXT ACTION</p><h3>小小守护，认真把关。</h3><p>手写的 ag 与小熊融成一个标志。让每个动作都带着明确的选择和依据，进入下一步。</p></div></div></div></section>
 
 <section class="faq wrap"><div><p class="eyebrow dark">GOOD TO KNOW</p><h2>开始前，你可能想了解。</h2></div><div class="faq-items"><details><summary>ActionGuard 是什么类型的插件？</summary><p>它是用于科研智能体工作流的动作校验组件。当前提供 Codex 本地 Skill、可分发插件包和通用 Python 核心。将它接在草稿生成之后、编译或执行之前即可；尚未发布到公共插件商店。</p></details><details><summary>它会替 Agent 补出缺失的实验选择吗？</summary><p>校验器恢复草稿或公开状态中已有依据的选择。缺少干预或重复次数时，它会返回原因；不会凭空填入默认重复次数。</p></details><details><summary>在线体验与 Python 组件有什么区别？</summary><p>页面使用 JavaScript 实现字段恢复和约束检查，便于本地体验；Python 组件是工作流接入版本。在线体验不调用编译模型，也不执行实验。规范转写后的动作仍需通过原组件的 validate_compiled() 检查。</p></details><details><summary>能用于所有类型的 Agent 动作吗？</summary><p>当前规则面向单干预实验设计，关键字段为 arms 和 n，其中 n 是 2–10 的整数。其他工具调用或多干预设计，需要扩展对应的字段契约和校验规则。</p></details><details><summary>怎样适配其他模型？</summary><p>校验核心不依赖模型 API。把任意模型的草稿、公开干预配置和剩余预算交给相同的 Python 接口即可。需要规范转写时，再用对应模型生成 JSON 并调用校验器复核。本版已提供 Codex 适配；其他模型的平台接入需要各自的工具调用适配，尚未完成端到端验证。</p></details><details><summary>会自动拦截 Codex 的所有操作吗？</summary><p>当前版本是可调用的科研动作校验 Skill，不会自动拦截所有 shell 命令或工具调用。若产品需要强制把关，应在执行器入口要求校验成功，再执行动作。</p></details><details><summary>怎样换成我自己的干预库？</summary><p>在在线体验中点击“编辑干预配置”，设置 candidate_interventions、candidate_mechanisms 与成本参数。接入 Python 时，把相同结构作为 state 传给 analyze()。示例配置只用于演示。</p></details></div></section>
-</main><footer><div class="wrap footer-content"><a class="brand" href="#"><img src="assets/actionguard-gate.png" alt="" width="28" height="28">ActionGuard</a><p>给下一步动作，一个明确的依据。</p><a href="https://github.com/Kukuokc/actionguard" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#integration">开始接入</a></div></footer>
+</main><footer><div class="wrap footer-content"><a class="brand" href="#"><span class="logo-frame logo-frame--small" aria-hidden="true"><img src="assets/actionguard-bear.png" alt="" width="28" height="28"></span>ActionGuard</a><p>给下一步动作，一个明确的依据。</p><a href="https://github.com/Kukuokc/actionguard" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#integration">开始接入</a></div></footer>
 <dialog id="config-dialog" aria-labelledby="config-title"><form id="config-form"><div class="dialog-heading"><h2 id="config-title">干预与预算配置</h2><button type="button" id="config-close" aria-label="关闭配置">×</button></div><p>示例数据可替换。成本使用非负数，最多六位小数；自然语言中的干预 ID 建议使用 A01、A02 格式。</p><label for="config-json">公开状态 JSON</label><textarea id="config-json" spellcheck="false" maxlength="50000"></textarea><p id="config-error" class="input-error" role="alert"></p><div class="dialog-actions"><button type="button" id="config-reset" class="button secondary-light">恢复示例配置</button><button type="submit" class="button run-button">应用配置</button></div></form></dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 </body></html>

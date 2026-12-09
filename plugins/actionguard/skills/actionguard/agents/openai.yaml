@@ -3,5 +3,5 @@ interface:
   short_description: "校验科研动作的干预、重复次数、字段依据和预算，再交给后续执行器"
   icon_small: "./assets/logo.png"
   icon_large: "./assets/logo.png"
-  brand_color: "#3159CD"
+  brand_color: "#263E83"
   default_prompt: "用 $actionguard 根据我的干预库和剩余预算校验这段实验草稿，并给出字段依据和处理结果。"

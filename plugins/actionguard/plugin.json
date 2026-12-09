@@ -14,7 +14,7 @@
         "longDescription": "A local Codex skill and deterministic Python validator for single-intervention experimental actions. Recover supported choices, retain field evidence, check costs, and validate compiled actions.",
         "developerName": "Kukuokc",
         "category": "Developer Tools",
-        "brandColor": "#3159CD",
+        "brandColor": "#263E83",
         "composerIcon": "./assets/logo.png",
         "logo": "./assets/logo.png",
         "defaultPrompt": ["Use ActionGuard to check this experimental draft against my intervention library and remaining budget."]

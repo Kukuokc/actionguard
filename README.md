@@ -1,4 +1,4 @@
-<p align="center"><img src="branding/actionguard-logo.png" width="112" alt="ActionGuard"></p>
+<p align="center"><img src="branding/actionguard-logo.png" width="220" alt="ActionGuard"></p>
 <h1 align="center">ActionGuard</h1>
 <p align="center">给 Agent 的下一步，加一道校验。</p>
 
@@ -64,6 +64,8 @@ Codex 版通过 Skill 调用同一份 Python 核心；规范转写由当前 Code
 
 当前检查范围是单干预实验：`arms` 只有一个干预，`n` 为 2–10 的整数。自然语言恢复使用确定性规则。它不是通用命令安全审计器，也不会自动拦截 Codex 的全部工具调用。需要强制把关的应用，应在执行器入口要求校验成功。
 
+网站的访问、管理、托管与费用说明见 [网站使用指南](docs/website-guide.md)。
+
 ## 运行产品网站
 
 ```bash
@@ -87,7 +89,7 @@ node scripts/check-parity.mjs
 - `dist/`：产品官网与浏览器演示。
 - `reference/actionguard_v2.py`：原始校验核心，用于对照。
 - `scripts/`：打包与行为检查。
-- `branding/`：蓝色关口 Logo 与设计说明。
+- `branding/`：手写 ag 小熊 Logo 与设计说明。
 
 Codex 适配器测试覆盖放行、转写、字段篡改、预算变化、冲突、非法配置、重复 JSON 键和安装保护；浏览器检查包含 176 个与 Python 核心的对照用例。测试不等同于任意自然语言上的正确性保证。
 

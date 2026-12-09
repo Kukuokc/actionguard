@@ -26,3 +26,11 @@
 .code-title a{color:#b6cdfb;text-decoration:underline;text-underline-offset:3px}
 .brand-section{background:#f6f8fe;border-top:1px solid #e3e9f4;padding:52px 0}.brand-story{display:grid;grid-template-columns:180px 1fr;align-items:center;gap:48px;max-width:870px;margin:auto}.brand-story img{width:180px;height:180px;object-fit:contain}.brand-story h3{font-size:25px;margin-bottom:12px}.brand-story p{font-size:16px;line-height:1.9;color:#60708c}.brand-story .eyebrow{color:#456ab3;margin-bottom:12px}
 @media(max-width:760px){.brand img{width:32px;height:32px}.brand-story{grid-template-columns:90px 1fr;gap:20px}.brand-story img{width:90px;height:90px}.brand-story h3{font-size:21px}.brand-story p{font-size:15px}.brand-section{padding:36px 0}}
+
+/* Chosen hand-drawn bear. Frame the unchanged artwork in small UI positions. */
+.logo-frame{display:inline-block;position:relative;flex:0 0 auto;width:44px;height:44px;overflow:hidden;border-radius:10px;background:#fff;vertical-align:middle}
+.logo-frame>img{position:absolute!important;width:190%!important;height:190%!important;max-width:none!important;left:-45%;top:-45%;object-fit:contain!important}
+.logo-frame--small{width:28px;height:28px;border-radius:6px}
+.brand-art{position:relative;overflow:hidden;width:180px;height:190px;border-radius:22px;background:#fff}
+.brand-story .brand-art img{position:absolute;width:190%;height:190%;max-width:none;left:-45%;top:-45%;object-fit:contain}
+@media(max-width:760px){.logo-frame{width:38px;height:38px;border-radius:9px}.logo-frame--small{width:25px;height:25px;border-radius:6px}.brand-art{width:90px;height:100px;border-radius:12px}}
